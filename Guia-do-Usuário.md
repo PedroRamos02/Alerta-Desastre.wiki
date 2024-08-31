@@ -1,4 +1,4 @@
-**Este é o guia do usuário, um informativo sobre como você usuário deverá usar o aplicativo ;)**
+**Este é o guia do usuário, um informativo sobre como você, usuário, deverá usar o aplicativo ;)**
 
 **1 - Página inicial:**
 
