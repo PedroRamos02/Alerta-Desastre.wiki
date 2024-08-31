@@ -33,5 +33,5 @@ O presente projeto trata-se de uma aplicação web desenvolvida com o intuito de
 
 **Guia do Usuário:** Aprenda a usar as funcionalidades do aplicativo para adicionar e visualizar informativos sobre desastres.
 
-![Imagem 1](https://mail.google.com/mail/u/0?ui=2&ik=8792c14f1f&attid=0.1&permmsgid=msg-f:1808935312039077670&th=191aa11507bfe726&view=fimg&fur=ip&sz=s0-l75-ft&attbid=ANGjdJ86tis4jmCIzg8tY0Q9otXKysROqQrHjGd7PKtBQk0-z5HxbOSPds6Cq0eHVYZ1mYGp7eOgepkZcvW2hFeEprUyRTd8yO1SePNWJdnTZUGVC0lJv2ecT-8YU2E&disp=emb&realattid=ii_m0il2f4f0)
+![Imagem 1](https://drive.google.com/file/d/1XSjCIqhoB4XeYNFhdfjpDMhRdu3HTE_9/view?usp=sharing)
 
