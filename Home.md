@@ -18,6 +18,13 @@ O presente projeto trata-se de uma aplicação web desenvolvida com o intuito de
 * Prevenção de possíveis acidentes;
 * Aumento do alcance/compartilhamento de informação.
 
+**Funcionalidades e Objetivos Principais:**
+
+- **Adição de Informativos**: Permite que usuários registrem novos desastres com detalhes como tipo de desastre, localização, descrição e medidas de segurança recomendadas.
+- **Visualização de Desastres**: Mostra uma lista de desastres recentes, incluindo mapas interativos que destacam as áreas afetadas.
+- **Notificações em Tempo Real**: Envia alertas e atualizações sobre novos desastres registrados para os usuários da plataforma.
+- **Filtro de Pesquisa**: Facilita a busca por desastres específicos ou em determinadas áreas.
+
 **Funcionalidades:**
 * Cadastro de Eventos: Permite que os usuários registrem eventos de desastres ou emergências.
 * Verificação de Eventos: Pergunta a outros usuários se o evento realmente está acontecendo.
