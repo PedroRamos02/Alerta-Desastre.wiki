@@ -1,5 +1,4 @@
-Bem-vindo ao **Alerta Desastre**! 
-O **Alerta Desastre** é uma ferramenta útil para manter a comunidade informada sobre eventos de desastre em tempo real. Ele permite que os usuários adicionem informações detalhadas sobre desastres recentes, como inundações, incêndios, terremotos e outros eventos críticos, para que outras pessoas na área possam ser alertadas e tomar as devidas precauções.
+Bem-vindo ao **Alerta Desastre**! Uma ferramenta útil para manter a comunidade informada sobre eventos de desastre em tempo real. Ele permite que os usuários adicionem informações detalhadas sobre desastres recentes, como inundações, incêndios, terremotos e outros eventos críticos, para que outras pessoas na área possam ser alertadas e tomar as devidas precauções.
 
 **Visão geral:**
 
