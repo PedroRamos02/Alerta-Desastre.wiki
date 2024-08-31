@@ -34,4 +34,4 @@ O presente projeto trata-se de uma aplicação web desenvolvida com o intuito de
 **Guia do Usuário:** Aprenda a usar as funcionalidades do aplicativo para adicionar e visualizar informativos sobre desastres.
 
 
-![1 - Página inicial:](https://github.com/PedroRamos02/Alerta-Desastre/wiki/aaa)
+![Página inicial:](https://github.com/user-attachments/assets/b6098d1a-33b6-4aa5-b635-27b22acbee0b)
