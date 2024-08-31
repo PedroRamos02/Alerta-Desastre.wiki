@@ -33,5 +33,6 @@ O presente projeto trata-se de uma aplicação web desenvolvida com o intuito de
 
 **Guia do Usuário:** Aprenda a usar as funcionalidades do aplicativo para adicionar e visualizar informativos sobre desastres.
 
+- [Guia do Usuário](link-para-guia-do-usuario): Aprenda a usar as funcionalidades do aplicativo para adicionar e visualizar informativos sobre desastres.
 
 ![Página inicial:](https://github.com/user-attachments/assets/b6098d1a-33b6-4aa5-b635-27b22acbee0b)
