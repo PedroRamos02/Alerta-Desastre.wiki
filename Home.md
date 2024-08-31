@@ -25,14 +25,11 @@ O presente projeto trata-se de uma aplicação web desenvolvida com o intuito de
 - **Notificações em Tempo Real**: Envia alertas e atualizações sobre novos desastres registrados para os usuários da plataforma.
 - **Filtro de Pesquisa**: Facilita a busca por desastres específicos ou em determinadas áreas.
 
-**Funcionalidades:**
-* Cadastro de Eventos: Permite que os usuários registrem eventos de desastres ou emergências.
-* Verificação de Eventos: Pergunta a outros usuários se o evento realmente está acontecendo.
-* Notificação de Alertas: Envia alertas para todos os usuários quando um evento é confirmado.
-
 **Tecnologias Utilizadas:**
 * Front-End: (React + TS);
 * Back-End: (Java, SpringBoot);
 * Banco de Dados: (MySQL);
 * Docker: Utilizado para containerização e gestão dos serviços.
+
+- [Guia do Usuário](link-para-guia-do-usuario): Aprenda a usar as funcionalidades do aplicativo para adicionar e visualizar informativos sobre desastres.
 
