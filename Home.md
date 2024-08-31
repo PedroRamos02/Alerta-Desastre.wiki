@@ -32,4 +32,4 @@ O presente projeto trata-se de uma aplicação web desenvolvida com o intuito de
 * Docker: Utilizado para containerização e gestão dos serviços.
 
 **Guia do Usuário:** Aprenda a usar as funcionalidades do aplicativo para adicionar e visualizar informativos sobre desastres.
-
+![1 - Página inicial:](https://github.com/PedroRamos02/Alerta-Desastre/wiki/aaa)
