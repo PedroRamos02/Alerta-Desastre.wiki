@@ -13,11 +13,6 @@ O presente projeto trata-se de uma aplicação web desenvolvida com o intuito de
 * Bruno Rosa;
 * Pedro Henrique Ramos Araujo.
 
-**Objetivos:**
-* Emitir alertas de desastres numa determinada localização;
-* Prevenção de possíveis acidentes;
-* Aumento do alcance/compartilhamento de informação.
-
 **Funcionalidades e Objetivos Principais:**
 
 - **Adição de Informativos**: Permite que usuários registrem novos desastres com detalhes como tipo de desastre, localização, descrição e medidas de segurança recomendadas.
