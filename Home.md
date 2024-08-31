@@ -8,7 +8,7 @@ O presente projeto trata-se de uma aplicação web desenvolvida com o intuito de
 
 * Felipe Seelend;
 * Victor Machado;
-* Lucas Albuquerque;
+* Lucas Thomas;
 * Matheus Melo;
 * Bruno Rosa;
 * Pedro Henrique Ramos Araujo.
